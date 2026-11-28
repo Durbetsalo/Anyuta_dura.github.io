@@ -981,7 +981,7 @@ function triggerCosmicEvent(mode) {
             hud.innerHTML = `
                 <div class="pig-badge">✦ КОСМИЧЕСКИЙ КВАЗАР ✦</div>
                 <div class="pig-title">хрю хрю Аня</div>
-                <div class="pig-hint">хрю-хрю сквозь пространство и время</div>
+                <div class="pig-hint">такая же свинка, как та что я в тт кидал</div>
             `;
             document.body.append(hud);
         } else if (mode === 'magnetar') {
